@@ -49,6 +49,18 @@ task(
   ),
 );
 
+task(
+  'memory-bench',
+  series(
+    'build',
+    jestTask({
+      config: path.join(__dirname, 'jest.config.js'),
+      nodeArgs: ['--experimental-vm-modules', '--expose-gc'],
+      testPathPattern: './tests/MemoryLeak.test.ts',
+    }),
+  ),
+);
+
 task('benchmark', series('build', runBenchTask()));
 
 task('clang-format', clangFormatTask({fix: argv().fix}));

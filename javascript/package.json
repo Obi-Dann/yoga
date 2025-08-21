@@ -31,6 +31,7 @@
     "lint:fix": "eslint . --fix",
     "prepack": "just prepack --config just.config.cjs",
     "test": "just test --config just.config.cjs",
+    "memory-bench": "just memory-bench --config just.config.cjs",
     "tsc": "tsc --noEmit"
   },
   "devDependencies": {
@@ -49,5 +50,12 @@
     "just-scripts": "^2.1.0",
     "ninja-binaries": "^1.11.1",
     "which": "^3.0.0"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^4.3.0",
+    "react": "^19.1.1"
+  },
+  "resolutions": {
+    "yoga-layout": "."
   }
 }
