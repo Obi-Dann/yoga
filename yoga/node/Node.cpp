@@ -65,12 +65,12 @@ YGSize Node::measure(
 
   if (yoga::isUndefined(size.height) || size.height < 0 ||
       yoga::isUndefined(size.width) || size.width < 0) {
-    yoga::log(
-        this,
-        LogLevel::Warn,
-        "Measure function returned an invalid dimension to Yoga: [width=%f, height=%f]",
-        size.width,
-        size.height);
+    // yoga::log(
+    //     this,
+    //     LogLevel::Warn,
+    //     "Measure function returned an invalid dimension to Yoga: [width=%f, height=%f]",
+    //     size.width,
+    //     size.height);
     return {
         .width = maxOrDefined(0.0f, size.width),
         .height = maxOrDefined(0.0f, size.height)};
